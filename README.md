@@ -7,7 +7,7 @@ Build a Flask registration app with Codex using Test-Driven Development (TDD).
 - `starter_files/` — everything you need before prompting Codex.
 - `complete_code/` — the completed application and tests.
 
-The `AGENTS.md` file contains **reusable TDD instructions** and **doesn't change from project to project**. The remaining starter files are specific to each project - you'd have to adjust `SPEC.md`, `requirements.txt`, and `PROMPT.md` based on your project needs.
+The `AGENTS.md` file contains **reusable TDD instructions** and **doesn't change from project to project**. The remaining starter files are specific to each project - you'd have to adjust `SPEC.md`, `requirements.txt`, `wireframe.png`, and `PROMPT.md` based on your project needs.
 
 ## Starter Files Explained
 
