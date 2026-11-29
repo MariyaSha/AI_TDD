@@ -63,14 +63,22 @@ Codex will build the entire application autonomously, following the TDD rules in
 
 ### 4. Run the Tests
 
-```bash
-python -m pytest -v
-```
-
 We use two types of tests:
 
 - **Backend tests (pytest):** Test the registration logic on the server.
 - **Browser tests (Playwright):** Test how the application behaves in a real Chromium browser.
+
+Run all automated tests:
+
+```bash
+python -m pytest -v
+```
+
+To watch the browser tests in action, run:
+
+```bash
+python -m pytest tests/test_browser.py -v --headed
+```
 
 To see the TDD development history:
 
