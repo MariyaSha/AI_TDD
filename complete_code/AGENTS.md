@@ -46,7 +46,7 @@ For each new feature, follow these five steps:
 ## Tools
 
 - Use the existing Conda environment `tdd_env`. Do not create another environment.
-- Use Flask for the application and pytest for testing.
+- Use pytest for backend testing.
 - Use Playwright with real Chromium to test browser interactions.
 - Check that the testing tools work before starting development.
 - Do not commit generated files, caches, or environments.
@@ -56,7 +56,7 @@ For each new feature, follow these five steps:
 When all features are implemented:
 
 1. Run all tests with `python -m pytest -v`.
-2. Verify that the Flask application starts.
+2. Verify that the application starts.
 3. Display the complete Git history with `git log --oneline --reverse`.
 4. Explain how to launch the application.
 
