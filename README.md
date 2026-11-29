@@ -52,7 +52,7 @@ curl -fsSL https://chatgpt.com/codex/install.sh | sh
 ```bash
 git init
 git add .
-git commit -m "Manual initialization"
+git commit -m "Initialize TDD Workflow"
 ```
 
 This allows us to track every step of the TDD process.
