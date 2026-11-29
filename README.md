@@ -1,6 +1,12 @@
 # Force AI to Follow TDD - AI Assisted Development You Can Actually Trust
 
-Build a Flask registration app with Codex using Test-Driven Development (TDD).
+Build apps with Codex (or any other agent) using Test-Driven Development (TDD).
+
+## 🎥 Video Tutorial
+
+This repository contains the source code and starter files from my Python Simplified video tutorial, where we make OpenAI Codex follow Test Driven Development (TDD) and build an entire application with just ONE prompt!
+
+<a href="https://youtu.be/YMGPttdQF8U" target="_blank"><img width="600" alt="AI Coding You Can Actually Trust" src="./thumbnail.png"/></a>
 
 ## Repository Files
 
